@@ -1,4 +1,7 @@
 
+## 5.8.2+fiz.2
+- fix(ios): payment intent status, capture method, charge status and payment status values unknown to the plugin no longer crash the app
+
 ## 5.8.2+fiz.1
 - feat: bumped the Android sdk to `5.8.2` and the iOS sdk to `5.8.0` (the last iOS release on CocoaPods). The Dart API of `4.7.3` is kept.
 - feat: added `PaymentIntentStatus.requiresReauthorization`, `ConnectionStatus.reconnecting`, `DisconnectReason.bluetoothPeerRemovedPairingInformation` and `TerminalExceptionCode.tapToPayPinUnavailable`
